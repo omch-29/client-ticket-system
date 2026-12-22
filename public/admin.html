@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin – 13202 Seats</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-admin>
+<main>
+<h1>13202 LTT–Rajgir Express · Admin</h1>
+<div class="m">Sunday, 10/01/2027 · <span id="count"></span> · <a class="sw" href="/">View page</a></div>
+<div class="m">White seat: tap to add it. Coloured seat: tap to edit. Each seat shows Saved ✓ or NOT SAVED ✗.</div>
+<div class="m" id="msg">Loading…</div>
+<div id="bad" hidden></div>
+<nav id="tabs"></nav>
+<div class="coach" id="coach"></div>
+<div class="addbox"><b id="addlbl">Add seats</b>
+<div class="two"><input id="addin" placeholder="e.g. 5, 6, 20-24" inputmode="text" autocomplete="off"><button id="addbtn">Add</button></div>
+<small id="addmsg">Seat numbers 1 to 72. Use commas and ranges. Add the passenger later.</small></div>
+<h2 id="lh"></h2>
+<div id="list"></div>
+<button class="big" id="copy">Copy all 4 coaches</button>
+<textarea id="out" hidden readonly></textarea>
+</main>
+<div id="login"><div class="card"><h3>Admin password</h3><input id="lpw" type="password" placeholder="Password" autocomplete="current-password"><button id="lbtn" class="big">Open</button><p id="lmsg"></p></div></div>
+
+<script src="app.js"></script>
+</body>
+</html>
