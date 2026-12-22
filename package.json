@@ -1,0 +1,6 @@
+{
+  "name": "seat-names",
+  "private": true,
+  "scripts": { "start": "node local-server.js" },
+  "dependencies": { "mongodb": "^6.10.0" }
+}
